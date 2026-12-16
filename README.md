@@ -31,3 +31,7 @@ Reports will be generated under `reports/mochawesome/` with videos & screenshots
 - `cypress/fixtures/` — Test data
 - `cypress/support/` — Commands & bootstrap
 - `config/*.env.json` — Environment-specific overrides
+
+## Author
+
+[BABOR-AIQA](https://github.com/BABOR-AIQA)
