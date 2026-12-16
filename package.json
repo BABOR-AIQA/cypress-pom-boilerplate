@@ -1,0 +1,16 @@
+{
+  "name": "cypress-pom-boilerplate",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test": "cypress run",
+    "report:open": "open reports/mochawesome/mochawesome.html || xdg-open reports/mochawesome/mochawesome.html || start reports\\mochawesome\\mochawesome.html"
+  },
+  "devDependencies": {
+    "cypress": "^13.12.0",
+    "cypress-mochawesome-reporter": "^3.7.0"
+  }
+}
